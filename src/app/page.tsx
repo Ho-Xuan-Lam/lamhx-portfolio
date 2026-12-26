@@ -66,6 +66,31 @@ export default function Page() {
           <ProjectsSection />
         </BlurFade>
       </section>
+      <section id="certifications">
+        <BlurFade delay={BLUR_FADE_DELAY * 7}>
+          <div className="flex min-h-0 flex-col gap-y-6">
+            <h2 className="text-xl font-bold">Certifications</h2>
+            <ul className="flex flex-col gap-5">
+              {DATA.certifications.map((cert) => (
+                <li key={cert.name} className="flex items-center gap-x-3 justify-between">
+                  <div className="flex-1 min-w-0 flex flex-col gap-0.5">
+                    <a
+                      href={cert.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold leading-snug w-fit underline-offset-4 hover:underline"
+                    >
+                      {cert.name}
+                    </a>
+                    <div className="text-sm text-muted-foreground">{cert.issuer}</div>
+                  </div>
+                  <span className="text-xs tabular-nums text-muted-foreground flex-none">{cert.date}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </BlurFade>
+      </section>
       <section id="skills">
         <div className="flex min-h-0 flex-col gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
@@ -117,6 +142,21 @@ export default function Page() {
             ))}
           </div>
         </div>
+      </section>
+      <section id="languages">
+        <BlurFade delay={BLUR_FADE_DELAY * 7}>
+          <div className="flex min-h-0 flex-col gap-y-6">
+            <h2 className="text-xl font-bold">Languages</h2>
+            <ul className="flex flex-col gap-2 text-sm">
+              {DATA.languages.map((language) => (
+                <li key={language.name} className="flex justify-between gap-3">
+                  <span className="font-semibold">{language.name}</span>
+                  <span className="text-muted-foreground text-right">{language.level}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </BlurFade>
       </section>
       <section id="contact">
         <BlurFade delay={BLUR_FADE_DELAY * 16}>

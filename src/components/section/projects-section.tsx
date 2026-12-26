@@ -34,7 +34,7 @@ export default function ProjectsSection() {
                         <BlurFade
                             key={project.title}
                             delay={BLUR_FADE_DELAY * 12 + id * 0.05}
-                            className="h-full sm:last:odd:col-span-2"
+                            className="h-full sm:first:col-span-2"
                         >
                             <ProjectCard title={project.title} meta={project.meta} highlights={project.highlights} tags={project.technologies} />
                         </BlurFade>

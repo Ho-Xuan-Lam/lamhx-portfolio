@@ -15,7 +15,7 @@ export const DATA = {
   description:
     "AI Developer in Da Nang, using AI workflows across development, from requirement analysis to testing. I specialize in React and Next.js web apps for international teams.",
   summary:
-    "I have been at [FPT Software Da Nang](#work) since 2021, building enterprise web applications for international clients. On my current project, AI skills and workflows handle requirement analysis, planning, coding and testing, and I review and confirm the output to ensure quality.\n\nMy core skills are React, Next.js and TypeScript, with hands-on experience in SSR/CSR architectures, Backend-for-Frontend layers, reusable UI components and frontend performance. I work with clients directly in English, from daily meetings to requirement discussions, and I have mentored junior developers.",
+    "I have been at [FPT Software Da Nang](#work) since 2021, building enterprise web applications for international clients. On my current project, AI workflows handle requirement analysis, planning, coding and testing, and I review and confirm the output to ensure quality. By my estimate, I now handle alone the work that used to take a team of 4 to 5.\n\nMy core skills are React, Next.js and TypeScript, with hands-on experience in SSR/CSR architectures, Backend-for-Frontend layers, reusable UI components and frontend performance. I work with clients directly in English, from daily meetings to requirement discussions, and I have mentored junior developers.",
   // Put a photo in /public and set its path here, e.g. "/me.jpg".
   avatarUrl: "",
   skills: [
@@ -24,6 +24,9 @@ export const DATA = {
       items: [
         { name: "AI-assisted development" },
         { name: "AI workflows" },
+        { name: "Claude" },
+        { name: "DeepSeek" },
+        { name: "Gemini" },
         { name: "AI-generated code review" },
       ],
     },
@@ -62,11 +65,14 @@ export const DATA = {
   navbar: [{ href: "#hero", icon: HomeIcon, label: "Home" }],
   contact: {
     email: "lamhx.qtri@gmail.com",
-    // Add LinkedIn here with the same shape to show it in the dock.
     social: {
       GitHub: {
         url: "https://github.com/Ho-Xuan-Lam",
         icon: Icons.github,
+      },
+      LinkedIn: {
+        url: "https://www.linkedin.com/in/xu%C3%A2n-l%C3%A2m-a31b971a9/",
+        icon: Icons.linkedin,
       },
       Email: {
         url: "mailto:lamhx.qtri@gmail.com",
@@ -81,7 +87,7 @@ export const DATA = {
       start: "Dec 2021",
       end: "Present",
       highlights: [
-        "Use AI skills and workflows on the current project to automate requirement analysis, planning, coding and testing, and review the output for quality.",
+        "Use AI workflows (Claude, DeepSeek) from requirement analysis to testing on the current project, reviewing the output for quality. By my estimate, releases take about 40% of the time they did before.",
         "Design and build scalable frontend architectures with React and Next.js (SSR/CSR hybrid).",
         "Develop complex TypeScript applications with Redux-Saga state management.",
         "Implemented a Backend-for-Frontend layer to decouple the frontend from backend services.",
@@ -107,27 +113,42 @@ export const DATA = {
       end: "2021",
     },
   ],
-  projects: [
+  certifications: [
     {
-      title: "AI-Driven Development Project",
-      meta: "Most recent project, ongoing",
-      highlights: [
-        "Use AI skills and workflows to automatically analyze requirements, create plans, write code and run tests.",
-        "Review and confirm the AI output as the developer in the loop.",
-        "Ensure the quality of what is delivered.",
-      ],
-      technologies: ["AI skills", "AI workflows", "Code review"],
+      name: "Claude Certified Developer - Foundations",
+      issuer: "Anthropic",
+      date: "Nov 2026",
+      href: "https://www.credly.com/badges/fe6cc074-b60d-4dd0-abfb-4d8a8088e3ee",
     },
     {
+      name: "Claude Certified Architect - Foundations",
+      issuer: "Anthropic",
+      date: "Nov 2026",
+      href: "https://www.credly.com/badges/cbdabdc9-0d93-4022-a2f4-b5c8f39f0e5e",
+    },
+    {
+      name: "Claude Code in Action",
+      issuer: "Anthropic",
+      date: "Jul 2026",
+      href: "https://verify.skilljar.com/c/x5mpr4xkuia3",
+    },
+  ],
+  languages: [
+    { name: "Vietnamese", level: "Native" },
+    { name: "English", level: "B1, comfortable in conversation" },
+  ],
+  projects: [
+    {
       title: "Recruit Web App",
-      meta: "International project, 100-person team",
+      meta: "Current project, international, 100-person team",
       highlights: [
-        "Built a scalable SSR/CSR hybrid application with Next.js.",
-        "Implemented a BFF architecture to decouple the frontend from microservices.",
-        "Built complex form validation with Zod.",
-        "Improved performance through code-splitting and bundle optimization.",
+        "Use Claude and DeepSeek workflows to analyze requirements, plan, code and test, with Gemini for search. I review and confirm every result.",
+        "Handle alone the work that used to take a team of 4 to 5 people (my estimate).",
+        "Cut release time to about 40% of what it was before (my estimate).",
+        "Build a scalable SSR/CSR hybrid application with Next.js and a BFF layer between the frontend and microservices.",
+        "Built complex form validation with Zod and improved performance through code-splitting and bundle optimization.",
       ],
-      technologies: ["Next.js", "Zod", "Jest", "Spring Boot", "PostgreSQL", "AWS"],
+      technologies: ["Claude", "DeepSeek", "Gemini", "Next.js", "Zod", "Jest", "Spring Boot", "PostgreSQL", "AWS"],
     },
     {
       title: "Shipping Web Admin",
